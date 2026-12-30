@@ -1,0 +1,16 @@
+77011fe607b3e109fd74a7647d4f1b7a8cd6b8e830a3fa018c02575562d77cea  data/adoption/nqf_adoption.csv
+a9f258f814c25a4d11848bf907ddb72c4210c88130a4207c51eaeac9bc842857  data/adoption/provenance.tsv
+354881ce3290f50372b86cdc89feda1335d287b2475334bf23dafb34d80a08c0  data/derived/country_year.csv
+a274c227192cbc15a2f33f464080de1cc86270c7d02977bf3abd4c4adfcd4b5e  data/raw/worldbank_2026-11/SE.SEC.ENRL.VO.FE.ZS.json
+1d3a70ddf557d81c48f5b24a39d03cba3efcf0a0985a8e26eabaa7c5146d33f1  data/raw/worldbank_2026-11/SE.SEC.ENRL.VO.ZS.json
+675a7a092dfc1cec4a46eb4b78dd5ec61e04ad19f519b60903ad0fab5b0b2502  data/raw/worldbank_2026-11/SE.SEC.ENRL.VO.json
+9219e37726144a75e3327f726606e873146c739ee9fec03248754395132be7e3  data/raw/worldbank_2026-11/SE.TER.ENRR.json
+683025f92166ce3ea47c8499237da848de8fd349c1ed19bb66190065707a6631  data/raw/worldbank_2026-11/SL.UEM.NEET.ZS.json
+a6cc91b73d6f910dc48d2d3b7bcf75307fc0e23feeb9db0ca115ce2880468c0e  data/raw/worldbank_2026-11/provenance.tsv
+b9e57fa8f0732bad8a97117762ca75de49e97247cec426f9931c51af87549986  data/raw/worldbank_2026-12/NY.GDP.MKTP.KD.ZG.json
+8593ef257a64aa51f33116c55027dced6c9382c6a11b7fe041aa0e489ea77f96  data/raw/worldbank_2026-12/SE.SEC.ENRL.json
+4a7dfd776e11a1f44d039231a2a7d54046fada0a30599a044c11e78d075e9140  data/raw/worldbank_2026-12/SL.EMP.1524.SP.ZS.json
+e5d18cea80793574a7ef810240c8dbedb221fe26054755054a4f11d337efbe9f  data/raw/worldbank_2026-12/SL.TLF.ACTI.1524.ZS.json
+3381e7e9de762ca8cf71db46324b9aa8edab056030a5c1c3a2c0f0f9aa78c4b0  data/raw/worldbank_2026-12/SL.UEM.1524.ZS.json
+33dc8891a97f966bc86931545def802418b9d8ef14cc4662f50ed1ad1ed5a1d1  data/raw/worldbank_2026-12/SP.POP.TOTL.json
+ef49315c2c201f002f7b394ab2632cbd9379c90a79d1c8a1a16639545df68897  data/raw/worldbank_2026-12/provenance.tsv

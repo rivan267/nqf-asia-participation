@@ -1,0 +1,11 @@
+country-year rows : 429
+countries         : 17
+years             : 1998-2024
+written           : data/derived/country_year.csv
+
+coverage per indicator:
+  voc_share_sec      n= 252  countries=16  Share of all students in secondary education e
+  voc_pupils         n= 233  countries=16  Secondary education, vocational pupils
+  voc_female_share   n= 211  countries=16  Secondary education, vocational pupils (% fema
+  tertiary_gross     n= 382  countries=17  School enrollment, tertiary (% gross)
+  youth_neet         n= 209  countries=17  Share of youth not in education, employment or

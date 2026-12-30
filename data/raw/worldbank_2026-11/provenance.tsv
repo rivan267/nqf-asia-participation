@@ -1,0 +1,5 @@
+SE.SEC.ENRL.VO.ZS	https://api.worldbank.org/v2/country/IDN;MYS;THA;VNM;PHL;KHM;LAO;MMR;IND;LKA;BGD;NPL;PAK;MNG;KOR;JPN;CHN/indicator/SE.SEC.ENRL.VO.ZS?format=json&per_page=2000&date=1998:2024	2026-11-06T23:45:05Z	252 obs
+SE.SEC.ENRL.VO	https://api.worldbank.org/v2/country/IDN;MYS;THA;VNM;PHL;KHM;LAO;MMR;IND;LKA;BGD;NPL;PAK;MNG;KOR;JPN;CHN/indicator/SE.SEC.ENRL.VO?format=json&per_page=2000&date=1998:2024	2026-11-06T23:45:07Z	233 obs
+SE.SEC.ENRL.VO.FE.ZS	https://api.worldbank.org/v2/country/IDN;MYS;THA;VNM;PHL;KHM;LAO;MMR;IND;LKA;BGD;NPL;PAK;MNG;KOR;JPN;CHN/indicator/SE.SEC.ENRL.VO.FE.ZS?format=json&per_page=2000&date=1998:2024	2026-11-06T23:45:08Z	211 obs
+SE.TER.ENRR	https://api.worldbank.org/v2/country/IDN;MYS;THA;VNM;PHL;KHM;LAO;MMR;IND;LKA;BGD;NPL;PAK;MNG;KOR;JPN;CHN/indicator/SE.TER.ENRR?format=json&per_page=2000&date=1998:2024	2026-11-06T23:45:09Z	382 obs
+SL.UEM.NEET.ZS	https://api.worldbank.org/v2/country/IDN;MYS;THA;VNM;PHL;KHM;LAO;MMR;IND;LKA;BGD;NPL;PAK;MNG;KOR;JPN;CHN/indicator/SL.UEM.NEET.ZS?format=json&per_page=2000&date=1998:2024	2026-11-06T23:45:10Z	209 obs

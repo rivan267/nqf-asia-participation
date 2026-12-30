@@ -1,0 +1,5 @@
+outcome,country_years,adopters_seen_after,yearly_change_before,yearly_change_after,systems_higher_after,systems_lower_after,treatment_coefficient,range_low,range_high
+Vocational share of secondary enrolment,245,6,-0.00,+0.13,3,2,+1.02,+0.1,+2.1
+Tertiary enrolment ratio,368,13,+0.84,+0.80,5,7,-3.88,-5.5,+2.6
+Youth inactivity,195,11,-0.29,-0.21,4,4,+0.05,-1.0,+2.1
+Share of women in vocational enrolment,204,7,+0.63,-0.23,1,5,-5.01,-6.6,+0.4

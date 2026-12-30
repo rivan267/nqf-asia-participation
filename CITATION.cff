@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the article and this repository."
+type: dataset
+title: "Data and code for \"Does the framework bind? National qualifications reform and post-compulsory participation in sixteen Asian systems, 2000–2024\""
+version: 1.0.0
+date-released: 2026-12-31
+url: "https://github.com/rivan267/nqf-asia-participation"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - given-names: "Sutrisno"
+    affiliation: "Universitas Negeri Malang"
+  - given-names: "Maisyaroh"
+    affiliation: "Universitas Negeri Malang"
+  - given-names: "Mustiningsih"
+    affiliation: "Universitas Negeri Malang"
+  - family-names: "Sumarsono"
+    given-names: "Raden Bambang"
+    affiliation: "Universitas Negeri Malang"
+preferred-citation:
+  type: article
+  title: "Does the framework bind? National qualifications reform and post-compulsory participation in sixteen Asian systems, 2000–2024"
+  journal: "Research in Post-Compulsory Education"
+  status: in-press
+  authors:
+    - given-names: "Sutrisno"
+    - given-names: "Maisyaroh"
+    - given-names: "Mustiningsih"
+    - family-names: "Sumarsono"
+      given-names: "Raden Bambang"

@@ -1,0 +1,3 @@
+source	url	retrieved	in_this_repository	sha256_of_retrieved_file
+UNESCO-UNEVOC Dynamic TVET Country Profiles	https://connect.unevoc.unesco.org/home/Dynamic+TVET+Country+Profiles/country=<ISO3>	2026-11-07T00:08:54Z	coded by the authors in nqf_adoption.csv	
+UNESCO-UNEVOC National Qualifications Frameworks list	https://connect.unevoc.unesco.org/details/api/?lang=en&type=nqf&keyed=1	2026-12-28	not redistributed; two dates (Sri Lanka 2012, Pakistan 2016) are used in scripts/robustness_checks.py	c96bf1cd4b559f19914c6fe0152e63a967d536ff28c87a727987147b1cea7d6a
